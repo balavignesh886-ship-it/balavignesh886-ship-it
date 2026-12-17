@@ -2,16 +2,21 @@
 
 **AI-assisted SEO, AEO/GEO and content specialist** based in Vellore, Tamil Nadu, India. Open to remote content-writing, SEO and AEO roles.
 
-I'm an SEO Analyst at Luname Marketing Solutions (since December 2024), where I handle SEO and content for five clients: Cable Ties Unlimited, a 2026 Inc. 5000 honoree with multi-million-dollar annual revenue; Cable Tie Supply, an industrial supplier since 2001; The Handmade Sign Co; Previewer; and Chef Anand Hub.
+I was an SEO Analyst at Luname Marketing Solutions from December 2024 to December 2026, where I handled SEO and content for five client sites: four US e-commerce brands (including a 2026 Inc. 5000 honoree with multi-million-dollar annual revenue and a US industrial supplier) and one Indian food brand.
 
 I draft with Claude, then edit and fact-check everything myself.
 
 ## Selected results
 
-- Grew a client site's organic clicks **8.6x (83 to 714) in 3 months**, and impressions from **13.2K to 132K**
 - Refreshed **1,000+ blog posts**, work that contributed to **+18% year-on-year organic revenue** for a US e-commerce client
 - Wrote product-page copy and meta titles and descriptions for **15,500+ product pages**
-- Publish about **28 SEO blog posts a month** across client sites
+- At a 2026 Inc. 5000 US industrial e-commerce client, I refresh every blog each month: **206 blog posts grew from 3,734 to 6,789 organic clicks (1.8x)**
+- At a US industrial supplier, I wrote 8 new blogs from May 2026 and revamped all meta tags: the blog grew from **0 to 231 organic clicks** and site clicks grew **5x (295 to 1,474)**
+- **AI-search clicks** (Google Search Console AI-generative report) grew **6.5x (1,012 to 6,587)** at the Inc. 5000 client, from **6 to 319** at the industrial supplier and from **11 to 180** at a US personalized e-commerce brand
+- Grew a client site's organic clicks **8.6x in 3 months (83 to 714)**, and impressions from **13.2K to 132K**
+- Published about **28 SEO blog posts a month** across client sites
+
+<sub>Search Console figures compare the last 6 months with the previous 6, unless stated otherwise.</sub>
 
 ## Certification
 
@@ -31,7 +36,6 @@ I draft with Claude, then edit and fact-check everything myself.
 
 - [Portfolio (PDF)](https://drive.google.com/file/d/1AEfhpRF7u4arGfZKLYXMdqVBdiZGChZH/view)
 - [SEO case study (PDF)](https://drive.google.com/file/d/1EnhD3msp78AUvTGF9JEKUM-dIX4ddVlB/view)
-- Live writing samples: [wedding sign buying guide](https://thehandmadesignco.com/blogs/blog/wedding-sign-guide) · [metal vs regular cable ties](https://cabletiesunlimited.com/blogs/learn/metal-toothed-cable-ties-vs-regular-cable-ties)
 
 ## Contact
 
