@@ -24,7 +24,7 @@ I draft with Claude, then edit and fact-check everything myself.
 
 ## Featured project: Claude skills for SEO, AEO and GEO
 
-**[seo-aeo-claude-skills](https://github.com/balavignesh886-ship-it/seo-aeo-claude-skills)** has six public Claude skills: page gap analysis, content prioritization for AI search, internal linking, measured GEO audits, e-commerce page optimization and structured data. They come from a larger system of 85 skills and 54 Python helper scripts that I built with Claude from course material. I direct and fact-check them; Claude drafts them. Each skill labels what is proven and what is not.
+**[seo-aeo-claude-skills](https://github.com/balavignesh886-ship-it/seo-aeo-claude-skills)** has six public Claude skills: page gap analysis, content prioritization for AI search, internal linking, measured GEO audits, e-commerce page optimization and structured data. They come from a larger private suite, now v10.19.0 with 104 modular skills organized into four focused packs (US B2B content writing, editorial and brand-voice QA, page, brief and audit graders, and SEO, AEO and GEO visibility), with 54 Python helper scripts that I built with Claude from course material. I direct and fact-check them; Claude drafts them. Each skill labels what is proven and what is not.
 
 ## How I work
 
